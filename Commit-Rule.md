@@ -3,15 +3,15 @@
 <li>커밋 유형별 이모지 매핑</li>
 </ul>
 
-커밋 유형 | 이모지 | 코드 | 사용 예시
+커밋 유형 | 이모지 | 사용 예시
 -- | -- | -- | --
-feat | ✨ | :sparkles: | 기능 추가
-fix | 🐛 | :bug: | 버그 수정
-docs | 📚 | :books: | 문서 업데이트
-style | 💄 | :lipstick: | 코드 포맷팅/코스메틱 변경
-refactor | ♻️ | :recycle: | 코드 리팩토링
-test | ✅ | :white_check_mark: | 테스트 코드 추가
-chore | 🔧 | :wrench: | 빌드/설정 변경
+feat | ✨ | 기능 추가
+fix | 🐛 |  버그 수정
+docs | 📚 |  문서 업데이트
+style | 💄 |  코드 포맷팅/코스메틱 변경
+refactor | ♻️ |  코드 리팩토링
+test | ✅ |  테스트 코드 추가
+chore | 🔧 |  빌드/설정 변경
 
 ```bash
 # 좋은 예
